@@ -1,8 +1,10 @@
 # Hi, I'm Andrey Kuzmin 👋
 
-**Senior Full Stack Engineer** · .NET & Angular · Microservices with DDD, CQRS & Clean Architecture
+**Senior Backend Engineer, AI Integrations at [Vic.ai](https://www.vic.ai)** · .NET & Angular · Microservices with DDD, CQRS & Clean Architecture
 
-Right now I'm building **MSG (MicroservicesGenerator)**, solo and in public: you design your .NET microservices visually (domain, APIs, events) and it generates the whole solution in .NET 10, with DDD, CQRS, an API gateway, Docker, integration events and its own test suite. I build it coordinating AI agents, and that tooling is open source: [baton](https://github.com/andrey342/baton) and [foreman](https://github.com/andrey342/foreman).
+Since December 2026 I'm a Backend Engineer on the AI Integrations team at **Vic.ai**, which builds AI for autonomous enterprise accounting. I connect the platform with the systems our customers use every day.
+
+On the side I'm building **MSG (MicroservicesGenerator)**, solo and in public: you design your .NET microservices visually (domain, APIs, events) and it generates the whole solution in .NET 10, with DDD, CQRS, an API gateway, Docker, integration events and its own test suite. I build it coordinating AI agents, and that tooling is open source: [baton](https://github.com/andrey342/baton) and [foreman](https://github.com/andrey342/foreman).
 
 Before that, 6+ years with .NET and Angular, on monoliths and microservices: new projects taken all the way to production and systems already running in it, in logistics, port operations, security, social care and IoT.
 
@@ -45,6 +47,7 @@ Also comfortable with: Java · Spring Boot · Node.js · React · Python · Kotl
 
 | Role | Company / Client | Highlights |
 |---|---|---|
+| **Backend Engineer, AI Integrations** (2026–present) | Vic.ai | Integrating Vic.ai's AI accounting platform with the systems customers use every day |
 | **Senior Full Stack Engineer** (2025–2026) | SII Group Spain · client: Prosegur | Evolving a production system with .NET 9 (DDD, CQRS, UoW), Oracle and Angular 19 in-house libraries; Docker & Kubernetes deployments |
 | **Full Stack Engineer** (2024–2025) | Clece · *Asisto-TAD* | Built a remote-assistance platform for elderly people **from scratch**: .NET 8 microservices, Kafka, YARP BFF gateway, Azure AD + JWT, Angular 18 component libraries |
 | **Full Stack Developer** (2022–2024) | Infoport Valencia · *ValenciaportPCS* | Maritime-port information platform (Angular, .NET, SQL Server, Elasticsearch, ActiveMQ); led the design and delivery of the *Venus* and *VenusConsumer* projects |
